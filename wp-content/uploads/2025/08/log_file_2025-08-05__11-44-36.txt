@@ -1,0 +1,78 @@
+
+---Downloaded files---
+The import files for: Construz Demo were successfully downloaded!
+Initial max execution time = 120
+Files info:
+Site URL = http://localhost:8585/GMP
+Data file = E:\xaamp2024\htdocs\GMP/wp-content/themes/construz/inc/demo-data/construz-demo.xml
+Widget file = E:\xaamp2024\htdocs\GMP/wp-content/themes/construz/inc/demo-data/construz-widgets-demo.wie
+Customizer file = not defined!
+Redux files:
+construz_opt -> E:\xaamp2024\htdocs\GMP/wp-content/themes/construz/inc/demo-data/redux_options_demo.json 
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing widgets---
+Blog Sidebar : 
+
+Bloc - No Title - Imported
+Bloc - No Title - Imported
+Bloc - No Title - Imported
+Bloc - No Title - Imported
+Bloc - No Title - Imported
+
+Page Sidebar : 
+
+Bloc - No Title - Widget already exists
+Bloc - No Title - Imported
+
+
+
+---Importing Redux settings---
+Redux settings import for: construz_opt finished successfully!
+
+---ocdi/after_import---
+
